@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to config.json and fill in from ONE real app login (see docs/REVERSE_ENGINEERING.md > Getting a session). config.json is gitignored. Never commit real values.",
+  "user_id": "YOUR_REG_NUMBER",
+  "access_token": "00000000-0000-0000-0000-000000000000",
+  "device_id": "0000000000000000",
+  "bearer": null
+}

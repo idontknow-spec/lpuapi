@@ -1,0 +1,23 @@
+# secrets / personal session — NEVER commit
+config.json
+*.session.json
+session.json
+
+# captures (contain live tokens, passwords, personal data)
+captures/
+*.flows
+*.mitm
+
+# apks / proprietary app bits
+*.apk
+*.apks
+*.idsig
+extracted/
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+build/
+dist/
